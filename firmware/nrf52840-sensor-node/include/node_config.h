@@ -1,7 +1,7 @@
 /**
  * @file node_config.h
  * @brief Hardware Pinout & Operating Parameters for nRF52840 Sensor Node
- * @author Kadir Mercan (Mercan Studio)
+ * @author Kadir Mercan
  */
 
 #ifndef NODE_CONFIG_H

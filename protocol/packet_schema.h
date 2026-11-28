@@ -2,7 +2,7 @@
  * @file packet_schema.h
  * @brief Unified Industrial BLE Telemetry Binary Protocol Schema
  * @details Shared binary frame format for Nordic nRF52 nodes, ESP32 gateways, and Python sniffers.
- * @author Kadir Mercan (Mercan Studio)
+ * @author Kadir Mercan
  */
 
 #ifndef PACKET_SCHEMA_H

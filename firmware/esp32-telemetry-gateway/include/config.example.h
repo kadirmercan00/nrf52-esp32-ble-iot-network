@@ -1,7 +1,7 @@
 /**
  * @file config.example.h
  * @brief Gateway Configuration Template (Copy to config.h for local compilation)
- * @author Kadir Mercan (Mercan Studio)
+ * @author Kadir Mercan
  */
 
 #ifndef GATEWAY_CONFIG_H

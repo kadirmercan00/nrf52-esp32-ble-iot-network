@@ -1,13 +1,13 @@
 /**
  * @file main.cpp
- * @brief Ultra-Low Power BLE Sensor Node Firmware for Nordic nRF52840 SoC
- * @author Kadir Mercan (Mercan Studio)
+ * @brief Low-Power BLE Dispenser Sensor Node Firmware for Seeed Studio XIAO nRF52840
+ * @author Kadir Mercan
  *
  * ARCHITECTURAL SPECIFICATION:
- * - Target Platform: Nordic Semiconductor nRF52840 (ARM Cortex-M4F @ 64 MHz)
- * - BLE Stack: Adafruit Bluefruit52Lib (Nordic SoftDevice S140 v6.1.1)
- * - File System: Internal LittleFS (Wear-leveling persistent pulse storage)
- * - Power Profile: Event-driven execution utilizing FreeRTOS sleep hooks (<18 uA quiescent)
+ * - Target Platform: Seeed Studio XIAO nRF52840 (Nordic ARM Cortex-M4F @ 64 MHz)
+ * - BLE Stack: Adafruit Bluefruit52Lib (Nordic SoftDevice S140)
+ * - File System: Internal LittleFS (Persistent pulse & state storage)
+ * - Power Source: 4x AA battery pack with event-driven BLE broadcast scheduling
  * - Telemetry Frame: 16-Byte packed binary layout with IEEE 802.3 CRC-32 integrity
  * - Refill Detection: Asynchronous lid microswitch timer with debounced state transition
  */
@@ -214,7 +214,7 @@ void setup(void) {
     Serial.println("  SoC         : Nordic Semiconductor nRF52840 (Cortex-M4F) ");
     Serial.println("  Storage     : Wear-Leveled LittleFS Internal Flash  ");
     Serial.println("  Protocol    : 16-Byte Packed Frame with IEEE 802.3 CRC ");
-    Serial.println("  Author      : Kadir Mercan (Mercan Studio)          ");
+    Serial.println("  Author      : Kadir Mercan                           ");
     Serial.println("=======================================================\n");
 
     // Initialize CRC table

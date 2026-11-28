@@ -1,7 +1,7 @@
 /**
  * @file main.cpp
  * @brief ESP32 Robust Edge Gateway - Deterministic 10-State FSM with BLE/Wi-Fi Coexistence
- * @author Kadir Mercan (Mercan Studio)
+ * @author Kadir Mercan
  *
  * ARCHITECTURAL OVERVIEW:
  * - 10-State Finite State Machine (FSM) ensuring deterministic single-threaded execution.
@@ -537,7 +537,7 @@ void setup(void) {
     Serial.println("  Architecture : Time-Multiplexed BLE / Wi-Fi Coexistence");
     Serial.println("  Integrity    : IEEE 802.3 CRC-32 Frame Verification   ");
     Serial.println("  Storage      : Non-Volatile Hardware Pulse Accounting ");
-    Serial.println("  Author       : Kadir Mercan (Mercan Studio)           ");
+    Serial.println("  Author       : Kadir Mercan                            ");
     Serial.println("=======================================================\n");
 
     initCRC32Table();
